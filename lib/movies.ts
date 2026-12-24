@@ -2191,7 +2191,7 @@ export const movies: Title[] = [
     "cast": "벤 버트 · 엘리사 나이트",
     "synopsis": "버려진 지구에서 쓰레기를 정리하던 로봇이 탐사 로봇 이브를 따라 우주로 향한다.",
     "reason": "작은 로봇의 몸짓으로 문명의 미래와 연결의 기쁨을 이야기한다.",
-    "image": "https://upload.wikimedia.org/wikipedia/en/c/c2/WALL-Eposter.jpg",
+    "image": "https://image.tmdb.org/t/p/w500/skTzymk67FfQSfGvwp4JSAqje4Z.jpg",
     "color": "#7d8561",
     "region": "해외",
     "source": "https://en.wikipedia.org/wiki/WALL-E"
@@ -2497,3 +2497,4 @@ export const movies: Title[] = [
     "source": "https://www.themoviedb.org/movie/786892"
   }
 ];
+

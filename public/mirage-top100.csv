@@ -1,0 +1,101 @@
+MIRAGE 추천 순위,영화,원제,연도,장르,감독,추천 이유,작품 정보 출처
+1,듄: 파트 2,DUNE: PART TWO,2024,SF · 모험,드니 빌뇌브,사막 행성의 장대한 풍경과 영웅을 만드는 믿음. 듄의 몰입감을 기준으로 삼는 이번 목록의 첫 작품.,https://en.wikipedia.org/wiki/Dune%3A_Part_Two
+2,인터스텔라,INTERSTELLAR,2014,SF · 모험,크리스토퍼 놀런,우주의 압도적인 크기와 가족을 향한 감정이 하나의 여정으로 만난다.,https://en.wikipedia.org/wiki/Interstellar_(film)
+3,블레이드 러너 2049,BLADE RUNNER 2049,2017,SF · 미스터리,드니 빌뇌브,"빛과 건축, 기억과 정체성. 빌뇌브 감독의 다른 세계를 탐험하는 가장 좋은 출발점.",https://en.wikipedia.org/wiki/Blade_Runner_2049
+4,컨택트,ARRIVAL,2016,SF · 미스터리,드니 빌뇌브,낯선 존재와 소통하는 과정이 시간과 삶을 바라보는 방식까지 바꾼다.,https://en.wikipedia.org/wiki/Arrival_(film)
+5,인셉션,INCEPTION,2010,SF · 스릴러,크리스토퍼 놀런,겹겹이 쌓이는 세계의 규칙과 정교한 액션이 함께 주는 몰입감.,https://en.wikipedia.org/wiki/Inception
+6,매트릭스,THE MATRIX,1999,SF · 액션,라나 워쇼스키 · 릴리 워쇼스키,"예언과 선택, 지배와 해방이라는 거대한 질문을 선명한 액션에 담았다.",https://en.wikipedia.org/wiki/The_Matrix
+7,듄,DUNE,2021,SF · 모험,드니 빌뇌브,"모래와 향신료, 제국과 가문. 두 번째 이야기에 앞서 다시 발견할 세계의 시작.",https://en.wikipedia.org/wiki/Dune_(2021_film)
+8,매드맥스: 분노의 도로,MAD MAX: FURY ROAD,2015,액션 · 모험,조지 밀러,자원 독점과 해방의 서사를 쉼 없는 추격전으로 펼치는 사막 액션.,https://en.wikipedia.org/wiki/Mad_Max%3A_Fury_Road
+9,반지의 제왕: 반지 원정대,THE LORD OF THE RINGS: THE FELLOWSHIP OF THE RING,2001,판타지 · 모험,피터 잭슨,"문명과 언어, 역사까지 살아 있는 세계에 오래 머물고 싶은 날을 위한 모험.",https://en.wikipedia.org/wiki/The_Lord_of_the_Rings%3A_The_Fellowship_of_the_Ring
+10,오펜하이머,OPPENHEIMER,2023,드라마 · 역사,크리스토퍼 놀런,개인의 선택이 역사의 방향을 바꿀 때 생기는 무게와 정치적 파장을 따라간다.,https://en.wikipedia.org/wiki/Oppenheimer_(film)
+11,반지의 제왕: 왕의 귀환,THE LORD OF THE RINGS: THE RETURN OF THE KING,2003,판타지 · 모험,피터 잭슨,거대한 전투와 작은 용기가 만나는 장편 서사의 결실. 앞선 두 편부터 이어 보기를 추천.,https://en.wikipedia.org/wiki/The_Lord_of_the_Rings%3A_The_Return_of_the_King
+12,반지의 제왕: 두 개의 탑,THE LORD OF THE RINGS: THE TWO TOWERS,2002,판타지 · 모험,피터 잭슨,"동맹과 전쟁, 흔들리는 왕국의 운명을 정교하게 확장하는 두 번째 이야기.",https://en.wikipedia.org/wiki/The_Lord_of_the_Rings%3A_The_Two_Towers
+13,다크 나이트,THE DARK KNIGHT,2008,액션 · 범죄,크리스토퍼 놀런,영웅의 대가와 공포의 정치가 강렬한 범죄극 안에서 충돌한다.,https://en.wikipedia.org/wiki/The_Dark_Knight
+14,2001 스페이스 오디세이,2001: A SPACE ODYSSEY,1968,SF · 모험,스탠리 큐브릭,대사보다 이미지와 시간을 통해 우주의 경이로움을 느끼고 싶을 때.,https://en.wikipedia.org/wiki/2001%3A_A_Space_Odyssey
+15,에이리언,ALIEN,1979,SF · 공포,리들리 스콧,산업적 우주선과 낯선 생명체가 만들어 내는 밀도 높은 공간 공포.,https://en.wikipedia.org/wiki/Alien_(film)
+16,에이리언 2,ALIENS,1986,SF · 액션,제임스 카메론,첫 편의 공포를 집단 생존과 전투로 확장한 박력 있는 속편.,https://en.wikipedia.org/wiki/Aliens_(film)
+17,터미네이터 2: 심판의 날,TERMINATOR 2: JUDGMENT DAY,1991,SF · 액션,제임스 카메론,"추격 액션 속에 운명과 자유의지, 인간다움에 대한 감정을 엮었다.",https://en.wikipedia.org/wiki/Terminator_2%3A_Judgment_Day
+18,칠드런 오브 맨,CHILDREN OF MEN,2006,SF · 스릴러,알폰소 쿠아론,무너지는 사회의 질감과 희망의 무게를 가까운 거리에서 체험하게 한다.,https://en.wikipedia.org/wiki/Children_of_Men
+19,가타카,GATTACA,1997,SF · 드라마,앤드루 니콜,타고난 운명을 거스르는 개인의 의지를 절제된 미래 세계에 담았다.,https://en.wikipedia.org/wiki/Gattaca
+20,콘택트,CONTACT,1997,SF · 드라마,로버트 저메키스,"과학과 믿음, 외로움과 발견이 만나 만드는 사색적인 우주 모험.",https://en.wikipedia.org/wiki/Contact_(1997_American_film)
+21,엑스 마키나,EX MACHINA,2014,SF · 스릴러,알렉스 가랜드,작은 공간에서도 세계 전체를 흔드는 질문을 던질 수 있다는 것을 보여 준다.,https://en.wikipedia.org/wiki/Ex_Machina_(film)
+22,서던 리치: 소멸의 땅,ANNIHILATION,2018,SF · 미스터리,알렉스 가랜드,독특한 생태계와 이해할 수 없는 존재가 주는 경이와 불안을 함께 느끼고 싶다면.,https://en.wikipedia.org/wiki/Annihilation_(film)
+23,더 문,MOON,2009,SF · 미스터리,던컨 존스,광활한 우주보다 한 인간의 정체성과 고독에 집중하는 단단한 SF.,https://en.wikipedia.org/wiki/Moon_(2009_film)
+24,선샤인,SUNSHINE,2007,SF · 스릴러,대니 보일,인류의 운명을 짊어진 탐사와 태양의 압도적인 존재감이 만난다.,https://en.wikipedia.org/wiki/Sunshine_(2007_film)
+25,그래비티,GRAVITY,2013,SF · 스릴러,알폰소 쿠아론,우주의 아름다움과 위험을 몸으로 느끼게 하는 짧고 강렬한 생존극.,https://en.wikipedia.org/wiki/Gravity_(2013_film)
+26,마션,THE MARTIAN,2015,SF · 모험,리들리 스콧,혹독한 행성에서 살아남는 과정이 뜻밖에 유쾌하고 따뜻하게 다가온다.,https://en.wikipedia.org/wiki/The_Martian_(film)
+27,엣지 오브 투모로우,EDGE OF TOMORROW,2014,SF · 액션,더그 라이먼,시간의 규칙을 배우는 재미와 전투의 속도감이 빈틈없이 맞물린다.,https://en.wikipedia.org/wiki/Edge_of_Tomorrow
+28,디스트릭트 9,DISTRICT 9,2009,SF · 액션,닐 블롬캠프,외계 문명이라는 설정을 차별과 권력의 문제로 날카롭게 연결한다.,https://en.wikipedia.org/wiki/District_9
+29,마이너리티 리포트,MINORITY REPORT,2002,SF · 스릴러,스티븐 스필버그,예언을 믿는 사회에서 선택은 가능한가. 듄의 운명이라는 주제를 다른 방식으로 만난다.,https://en.wikipedia.org/wiki/Minority_Report
+30,에이 아이,A.I. ARTIFICIAL INTELLIGENCE,2001,SF · 드라마,스티븐 스필버그,미래의 문명을 통해 사랑과 인간의 욕망을 오래 생각하게 하는 이야기.,https://en.wikipedia.org/wiki/A.I._Artificial_Intelligence
+31,이터널 선샤인,ETERNAL SUNSHINE OF THE SPOTLESS MIND,2004,로맨스 · SF,미셸 공드리,기억이라는 세계를 탐험하며 사랑의 불완전함을 받아들이는 로맨스.,https://en.wikipedia.org/wiki/Eternal_Sunshine_of_the_Spotless_Mind
+32,그녀,HER,2013,로맨스 · SF,스파이크 존즈,부드러운 미래의 풍경 안에서 연결과 외로움의 의미를 묻는다.,https://en.wikipedia.org/wiki/Her_(film)
+33,에브리씽 에브리웨어 올 앳 원스,EVERYTHING EVERYWHERE ALL AT ONCE,2022,SF · 모험,대니얼 콴 · 대니얼 샤이너트,무한한 가능성 끝에 가장 가까운 사람을 다시 바라보게 하는 독특한 모험.,https://en.wikipedia.org/wiki/Everything_Everywhere_All_at_Once
+34,프레스티지,THE PRESTIGE,2006,미스터리 · 스릴러,크리스토퍼 놀런,관객의 시선을 설계하는 이야기와 집착의 대가가 끝까지 맞물린다.,https://en.wikipedia.org/wiki/The_Prestige
+35,메멘토,MEMENTO,2000,미스터리 · 스릴러,크리스토퍼 놀런,이야기의 순서를 따라가며 기억과 진실을 직접 의심하게 만드는 퍼즐.,https://en.wikipedia.org/wiki/Memento_(film)
+36,셔터 아일랜드,SHUTTER ISLAND,2010,미스터리 · 스릴러,마틴 스코세이지,고립된 공간과 불안한 시선이 만들어 내는 짙은 심리 미스터리.,https://en.wikipedia.org/wiki/Shutter_Island_(film)
+37,나를 찾아줘,GONE GIRL,2014,스릴러 · 미스터리,데이비드 핀처,"관계와 이미지, 미디어가 만드는 진실을 차갑고 정교하게 뒤집는다.",https://en.wikipedia.org/wiki/Gone_Girl_(film)
+38,프리즈너스,PRISONERS,2013,스릴러 · 범죄,드니 빌뇌브,빌뇌브의 긴장 조율과 선택의 무게를 가장 어두운 현실에서 만나는 작품.,https://en.wikipedia.org/wiki/Prisoners_(2013_film)
+39,시카리오: 암살자의 도시,SICARIO,2015,스릴러 · 범죄,드니 빌뇌브,"풍경과 침묵만으로도 긴장을 만드는 연출, 불투명한 권력의 구조가 인상적이다.",https://en.wikipedia.org/wiki/Sicario_(2015_film)
+40,노인을 위한 나라는 없다,NO COUNTRY FOR OLD MEN,2007,범죄 · 스릴러,조엘 코엔 · 에단 코엔,황량한 풍경과 피할 수 없는 운명의 감각이 오래 남는 범죄극.,https://en.wikipedia.org/wiki/No_Country_for_Old_Men
+41,쇼생크 탈출,THE SHAWSHANK REDEMPTION,1994,드라마 · 범죄,프랭크 다라본트,시간을 견디는 인물과 차곡차곡 쌓이는 감정이 만드는 깊은 여운.,https://en.wikipedia.org/wiki/The_Shawshank_Redemption
+42,대부,THE GODFATHER,1972,범죄 · 드라마,프랜시스 포드 코폴라,"가문과 승계, 보호라는 이름의 폭력. 듄의 권력 서사를 현실의 가족으로 옮겨 본다면.",https://en.wikipedia.org/wiki/The_Godfather
+43,대부 2,THE GODFATHER PART II,1974,범죄 · 드라마,프랜시스 포드 코폴라,제국이 커질수록 개인이 잃는 것들을 두 세대의 시간으로 비춘다.,https://en.wikipedia.org/wiki/The_Godfather_Part_II
+44,파이트 클럽,FIGHT CLUB,1999,드라마 · 스릴러,데이비드 핀처,"소비와 정체성, 집단의 믿음이 어떻게 폭주하는지 거칠게 밀어붙인다.",https://en.wikipedia.org/wiki/Fight_Club
+45,세븐,SEVEN,1995,범죄 · 스릴러,데이비드 핀처,도시의 어둠과 추적의 긴장이 마지막까지 이어지는 묵직한 범죄 스릴러.,https://en.wikipedia.org/wiki/Seven_(1995_film)
+46,양들의 침묵,THE SILENCE OF THE LAMBS,1991,범죄 · 스릴러,조너선 드미,대화와 눈빛만으로도 압도적인 긴장을 만드는 인물 중심의 수사극.,https://en.wikipedia.org/wiki/The_Silence_of_the_Lambs_(film)
+47,위플래쉬,WHIPLASH,2014,드라마 · 음악,데이미언 셔젤,예술적 성취와 집착의 경계가 공연의 리듬처럼 팽팽하게 쌓인다.,https://en.wikipedia.org/wiki/Whiplash_(2014_film)
+48,소셜 네트워크,THE SOCIAL NETWORK,2010,드라마 · 전기,데이비드 핀처,새로운 제국이 태어나는 순간을 날카로운 대사와 관계의 균열로 그린다.,https://en.wikipedia.org/wiki/The_Social_Network
+49,트루먼 쇼,THE TRUMAN SHOW,1998,드라마 · SF,피터 위어,주어진 세계를 의심하고 경계 밖을 선택하는 용기가 따뜻하게 남는다.,https://en.wikipedia.org/wiki/The_Truman_Show
+50,그랜드 부다페스트 호텔,THE GRAND BUDAPEST HOTEL,2014,코미디 · 모험,웨스 앤더슨,"정교한 색감과 공간, 사라지는 시대에 대한 애정으로 완성한 작은 세계.",https://en.wikipedia.org/wiki/The_Grand_Budapest_Hotel
+51,기생충,PARASITE,2019,스릴러 · 드라마,봉준호,계단과 집의 구조가 곧 계급의 지도가 되는 촘촘한 이야기.,https://en.wikipedia.org/wiki/Parasite_(2019_film)
+52,살인의 추억,MEMORIES OF MURDER,2003,범죄 · 스릴러,봉준호,"사건의 미궁과 시대의 풍경, 인물의 무력감이 함께 남는 수사극.",https://en.wikipedia.org/wiki/Memories_of_Murder
+53,올드보이,OLDBOY,2003,스릴러 · 미스터리,박찬욱,강렬한 화면과 정교하게 얽힌 복수의 구조. 잔혹한 분위기의 스릴러를 찾을 때.,https://en.wikipedia.org/wiki/Oldboy_(2003_film)
+54,아가씨,THE HANDMAIDEN,2016,로맨스 · 스릴러,박찬욱,서로 다른 시점과 욕망이 이야기를 새롭게 바꾸는 섬세한 성인 드라마.,https://en.wikipedia.org/wiki/The_Handmaiden
+55,헤어질 결심,DECISION TO LEAVE,2022,로맨스 · 미스터리,박찬욱,증거와 감정이 서로를 가리는 순간을 따라가는 절제된 미스터리 멜로.,https://en.wikipedia.org/wiki/Decision_to_Leave
+56,버닝,BURNING,2018,미스터리 · 드라마,이창동,모호한 단서와 계급의 거리감이 서서히 불안을 키우는 느린 미스터리.,https://en.wikipedia.org/wiki/Burning_(2018_film)
+57,마더,MOTHER,2009,미스터리 · 드라마,봉준호,보호와 집착이 겹치는 감정을 집요하게 따라가는 인물 중심의 이야기.,https://en.wikipedia.org/wiki/Mother_(2009_film)
+58,추격자,THE CHASER,2008,범죄 · 스릴러,나홍진,한순간도 안심하기 어려운 추적과 시간의 압박이 강렬한 스릴러.,https://www.themoviedb.org/movie/13855
+59,아저씨,THE MAN FROM NOWHERE,2010,액션 · 범죄,이정범,절제된 인물의 감정이 단단한 액션으로 터져 나오는 구출극.,https://www.themoviedb.org/movie/51608
+60,부산행,TRAIN TO BUSAN,2016,액션 · 스릴러,연상호,닫힌 공간의 속도감과 위기 속 인간의 선택이 선명한 생존극.,https://en.wikipedia.org/wiki/Train_to_Busan
+61,신세계,NEW WORLD,2013,범죄 · 드라마,박훈정,"가문 대신 조직, 왕위 대신 회장직. 권력 승계와 이중 정체성의 긴장을 즐긴다면.",https://en.wikipedia.org/wiki/New_World_(2013_film)
+62,암살,ASSASSINATION,2015,액션 · 역사,최동훈,서로 다른 목적을 가진 인물들이 만나는 대규모 시대 액션.,https://en.wikipedia.org/wiki/Assassination_(2015_film)
+63,밀정,THE AGE OF SHADOWS,2016,스릴러 · 역사,김지운,"의심과 신뢰가 뒤집히는 첩보전, 공간을 활용한 긴장감이 돋보인다.",https://en.wikipedia.org/wiki/The_Age_of_Shadows
+64,택시운전사,A TAXI DRIVER,2017,드라마 · 역사,장훈,거대한 역사 속에 들어선 평범한 사람의 시선과 변화를 따라간다.,https://en.wikipedia.org/wiki/A_Taxi_Driver
+65,1987,1987: WHEN THE DAY COMES,2017,드라마 · 역사,장준환,한 명의 영웅보다 서로 연결된 선택들이 시대를 바꾸는 과정을 보여 준다.,https://en.wikipedia.org/wiki/1987%3A_When_the_Day_Comes
+66,서울의 봄,12.12: THE DAY,2023,드라마 · 역사,김성수,권력의 향방이 바뀌는 시간을 밀도 높은 대치와 선택으로 압축한다.,https://en.wikipedia.org/wiki/12.12%3A_The_Day
+67,파묘,EXHUMA,2024,미스터리 · 공포,장재현,의식과 땅에 새겨진 역사를 독특한 규칙의 오컬트 세계로 엮었다.,https://en.wikipedia.org/wiki/Exhuma
+68,콘크리트 유토피아,CONCRETE UTOPIA,2023,드라마 · 스릴러,엄태화,"닫힌 공동체에서 탄생하는 지도자와 믿음, 자원 배분의 정치가 흥미롭다.",https://en.wikipedia.org/wiki/Concrete_Utopia
+69,리틀 포레스트,LITTLE FOREST,2018,드라마,임순례,거대한 세계를 여행한 뒤 잠시 숨을 고르고 싶은 날의 조용한 선택.,https://www.themoviedb.org/movie/448491
+70,엑시트,EXIT,2019,액션 · 코미디,이상근,"명확한 목표와 공간 활용, 생활감 있는 인물이 만드는 경쾌한 생존 액션.",https://en.wikipedia.org/wiki/Exit_(2019_film)
+71,라라랜드,LA LA LAND,2016,로맨스 · 음악,데이미언 셔젤,"화려한 색채와 꿈, 서로 다른 미래에 대한 감정이 오래 남는 로맨스.",https://en.wikipedia.org/wiki/La_La_Land
+72,비포 선라이즈,BEFORE SUNRISE,1995,로맨스 · 드라마,리처드 링클레이터,거창한 사건 없이도 두 인물의 대화가 하나의 세계가 되는 영화.,https://en.wikipedia.org/wiki/Before_Sunrise
+73,비포 선셋,BEFORE SUNSET,2004,로맨스 · 드라마,리처드 링클레이터,흘러간 시간이 사랑과 선택을 어떻게 바꾸는지 섬세하게 듣게 한다.,https://en.wikipedia.org/wiki/Before_Sunset
+74,어바웃 타임,ABOUT TIME,2013,로맨스 · 판타지,리처드 커티스,특별한 능력보다 평범한 하루의 가치를 발견하는 따뜻한 이야기.,https://en.wikipedia.org/wiki/About_Time_(2013_film)
+75,노트북,THE NOTEBOOK,2004,로맨스 · 드라마,닉 카사베티스,한 관계의 시간을 끝까지 따라가고 싶은 날에 어울리는 정통 멜로.,https://en.wikipedia.org/wiki/The_Notebook
+76,패스트 라이브즈,PAST LIVES,2023,로맨스 · 드라마,셀린 송,다른 삶의 가능성과 지금의 선택 사이에 남는 감정을 담담하게 비춘다.,https://en.wikipedia.org/wiki/Past_Lives_(film)
+77,타오르는 여인의 초상,PORTRAIT OF A LADY ON FIRE,2019,로맨스 · 드라마,셀린 시아마,"시선과 침묵, 기억의 이미지가 만드는 섬세하고 절제된 사랑 이야기.",https://en.wikipedia.org/wiki/Portrait_of_a_Lady_on_Fire
+78,화양연화,IN THE MOOD FOR LOVE,2000,로맨스 · 드라마,왕가위,"공간과 색, 말하지 못한 감정으로 완성하는 짙은 여운의 멜로.",https://en.wikipedia.org/wiki/In_the_Mood_for_Love
+79,아멜리에,AMÉLIE,2001,로맨스 · 코미디,장피에르 주네,세상을 바라보는 작은 습관이 색채 가득한 상상의 공간으로 펼쳐진다.,https://www.themoviedb.org/movie/194
+80,작은 아씨들,LITTLE WOMEN,2019,드라마 · 로맨스,그레타 거윅,익숙한 고전을 시간의 교차와 각자의 목소리로 새롭게 발견하는 영화.,https://en.wikipedia.org/wiki/Little_Women_(2019_film)
+81,센과 치히로의 행방불명,SPIRITED AWAY,2001,애니메이션 · 판타지,미야자키 하야오,독창적인 생물과 규칙이 살아 있는 세계에 자연스럽게 빠져드는 모험.,https://en.wikipedia.org/wiki/Spirited_Away
+82,모노노케 히메,PRINCESS MONONOKE,1997,애니메이션 · 판타지,미야자키 하야오,"자원과 생태, 문명의 충돌을 한쪽의 선악으로 단정하지 않는 장대한 이야기.",https://en.wikipedia.org/wiki/Princess_Mononoke
+83,하울의 움직이는 성,HOWL'S MOVING CASTLE,2004,애니메이션 · 판타지,미야자키 하야오,"살아 움직이는 공간과 전쟁의 그림자, 다정한 인물이 만나는 판타지.",https://en.wikipedia.org/wiki/Howl's_Moving_Castle_(film)
+84,너의 이름은.,YOUR NAME,2016,애니메이션 · 로맨스,신카이 마코토,"빛과 풍경, 만남을 향한 감정이 하나로 커지는 판타지 로맨스.",https://en.wikipedia.org/wiki/Your_Name
+85,스즈메의 문단속,SUZUME,2022,애니메이션 · 모험,신카이 마코토,일상의 공간에 겹쳐진 다른 세계와 상실을 마주하는 여정.,https://www.themoviedb.org/movie/916224
+86,아키라,AKIRA,1988,애니메이션 · SF,오토모 가쓰히로,"압도적인 도시의 밀도와 권력, 통제할 수 없는 힘이 충돌하는 사이버펑크.",https://www.themoviedb.org/movie/149
+87,공각기동대,GHOST IN THE SHELL,1995,애니메이션 · SF,오시이 마모루,"인간과 기계의 경계, 자아와 기억을 묻는 사색적인 미래 풍경.",https://www.themoviedb.org/movie/9323
+88,월-E,WALL-E,2008,애니메이션 · SF,앤드루 스탠턴,작은 로봇의 몸짓으로 문명의 미래와 연결의 기쁨을 이야기한다.,https://en.wikipedia.org/wiki/WALL-E
+89,코코,COCO,2017,애니메이션 · 판타지,리 언크리치,낯선 세계를 발견하는 즐거움과 기억되는 것의 의미가 따뜻하게 만난다.,https://en.wikipedia.org/wiki/Coco_(2017_film)
+90,스파이더맨: 뉴 유니버스,SPIDER-MAN: INTO THE SPIDER-VERSE,2018,애니메이션 · 액션,밥 퍼시케티 · 피터 램지 · 로드니 로스먼,만화의 시각 언어를 움직이는 화면으로 확장하며 새로운 영웅의 시작을 그린다.,https://en.wikipedia.org/wiki/Spider-Man:_Into_the_Spider-Verse
+91,스파이더맨: 어크로스 더 유니버스,SPIDER-MAN: ACROSS THE SPIDER-VERSE,2023,애니메이션 · 액션,조아킹 두스 산투스 · 켐프 파워스 · 저스틴 K. 톰프슨,각기 다른 그림체의 세계가 영웅의 운명을 둘러싼 갈등으로 연결된다. 후속 이야기로 이어지는 구성.,https://en.wikipedia.org/wiki/Spider-Man:_Across_the_Spider-Verse
+92,인투 더 와일드,INTO THE WILD,2007,드라마 · 모험,숀 펜,"끝없는 자연과 자유에 대한 갈망, 홀로 살아간다는 질문을 따라간다.",https://en.wikipedia.org/wiki/Into_the_Wild_(film)
+93,라이프 오브 파이,LIFE OF PI,2012,모험 · 드라마,이안,"바다의 경이로운 이미지와 이야기, 믿음에 대한 질문이 겹친다.",https://en.wikipedia.org/wiki/Life_of_Pi_(film)
+94,레버넌트: 죽음에서 돌아온 자,THE REVENANT,2015,모험 · 드라마,알레한드로 곤살레스 이냐리투,거대한 자연 앞에 놓인 인간의 집념을 차가운 풍경 속에서 체험한다.,https://en.wikipedia.org/wiki/The_Revenant_(2015_film)
+95,1917,1917,2019,전쟁 · 드라마,샘 멘데스,인물과 함께 이동하는 화면이 임무의 시간과 위험을 직접 느끼게 한다.,https://en.wikipedia.org/wiki/1917_(2019_film)
+96,크리에이터,THE CREATOR,2023,SF · 액션,가렛 에드워즈,자연과 거대한 기계 문명이 섞인 풍경을 탐험하고 싶을 때.,https://en.wikipedia.org/wiki/The_Creator_(2023_film)
+97,미키 17,MICKEY 17,2025,SF · 블랙코미디,봉준호,"행성 개척과 계급, 노동의 문제를 독특한 복제인간 설정으로 비튼다.",https://www.themoviedb.org/movie/696506
+98,에이리언: 로물루스,ALIEN: ROMULUS,2024,SF · 공포,페데 알바레스,우주 공간의 물성과 폐쇄된 통로가 만들어 내는 밀도 높은 생존 공포.,https://en.wikipedia.org/wiki/Alien%3A_Romulus
+99,승리호,SPACE SWEEPERS,2021,SF · 모험,조성희,개성 있는 팀과 생활감 있는 우주를 만나는 한국형 우주 모험.,https://www.themoviedb.org/movie/581389
+100,퓨리오사: 매드맥스 사가,FURIOSA: A MAD MAX SAGA,2024,액션 · 모험,조지 밀러,"사막의 자원과 거점, 지배자들의 전쟁을 더 긴 시간의 서사로 확장한다.",https://www.themoviedb.org/movie/786892
